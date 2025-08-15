@@ -35,12 +35,22 @@ Launching Spiderfoot: <br/>
 <img src="https://imgur.com/j5lV0p2.png="Spiderfoot"/>
 <br />
 <br />
-Xml:  <br/>
-<img src="https://imgur.com/hNVuKYf.png" height="80%" width="80%" alt="Yaml_Xml_Json"/>
+New Scan Template:  <br/>
+<img src="https://imgur.com/oDHaW5F.png" height="80%" width="80%" alt="spiderfoot"/>
 <br />
 <br />
-Json:  <br/>
-<img src="https://imgur.com/dmfeboM.png" height="80%" width="80%" alt="Yaml_Xml_Json"/>
+Scan Result Summary:  <br/>
+<img src="https://imgur.com/Cp4rnd2.png" height="80%" width="80%" alt="spiderfoot"/>
+<br />
+<br />
+
+Scan Result Browser:  <br/>
+<img src="https://imgur.com/KHdGqDy.png" height="80%" width="80%" alt="spiderfoot"/>
+<br />
+<br />
+
+Scan Result Graph:  <br/>
+<img src="https://imgur.com/XnlH2Se.png" height="80%" width="80%" alt="spiderfoot"/>
 </p>
 
 <!--
