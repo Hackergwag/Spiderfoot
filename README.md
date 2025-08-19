@@ -43,12 +43,12 @@ Scan Result Summary:  <br/>
 <img src="https://imgur.com/Cp4rnd2.png" height="80%" width="80%" alt="spiderfoot"/>
 <br />
 <br />
-
+<p align="center">
 Scan Result Browser:  <br/>
 <img src="https://imgur.com/KHdGqDy.png" height="80%" width="80%" alt="spiderfoot"/>
 <br />
 <br />
-
+<p align="center">
 Scan Result Graph:  <br/>
 <img src="https://imgur.com/XnlH2Se.png" height="80%" width="80%" alt="spiderfoot"/>
 </p>
